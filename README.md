@@ -15,6 +15,7 @@ Python · FastAPI · PostgreSQL · Redis · Docker · React/TypeScript · PowerS
 
 ## Projetos
 - [Process Automation AI Agent](https://github.com/pabloperezdev/process-automation-ai-agent) — agente de triagem com RAG e citações, aprovação humana (`can_approve`), servidor MCP próprio, auditoria e evals
+- [Smart Screen Lock](https://github.com/pabloperezdev/smart-screen-lock) — PoC Python de presença por câmera que solicita o bloqueio nativo do Windows, sem reconhecimento facial, com máquina de estados, auditoria e privacidade/LGPD
 - [PowerShell](https://github.com/pabloperezdev/PowerShell) — utilitário de comparação de diretórios por hash
 
 ## Formação
