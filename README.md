@@ -1,33 +1,25 @@
-# Olá! Eu sou [Pablo Perez] 👋
+# Pablo Perez
 
- - Atenção:  Profissional Python em desenvolvimento.
+**Automação de processos e agentes de IA com engenharia de produção.**
 
- - Atualmente trabalho com RPA Fortra e banco de dados SQl Server
+Trabalho com automação de processos críticos (BPA/Fortra Automate, migração para Flow), Python e integrações — com aprovação humana, auditoria e segurança como parte do desenho, não como remendo.
 
-💻 Desenvolvedor de Software em ascensão com foco em [Python].
+## O que eu construo
+- Workflows de automação com estado, filas, retries e trilha de auditoria
+- APIs e integrações (REST, webhooks, bancos de dados)
+- Agentes de IA com human-in-the-loop, RAG com citações e ferramentas via MCP
+- Sistemas white-label multi-tenant com RBAC e permissão de aprovação
 
+## Stack
+Python · FastAPI · PostgreSQL · Redis · Docker · React/TypeScript · PowerShell · SQL Server · GitHub Actions
 
+## Projetos
+- [PowerShell](https://github.com/pabloperezdev/PowerShell) — utilitário de comparação de diretórios por hash
+- Showcase de agente de automação com RAG, MCP, aprovação humana e evals — em publicação
 
-🚀 Habilidades:
-- **Linguagens**: Python, SQL Server, Postgres
-- **Ferramentas**: Git, Docker, 
+## Formação
+Pós-graduação em Gestão de Serviços em TI (GSTSTI). Estudando desenvolvimento de agentes de IA, segurança de pagamentos (PCI DSS) e arquitetura de automação.
 
-🌐 [Portfólio](link), [LinkedIn](link), [E-mail](@pabloperez1987@gmail.com)
-
-📊 Estatísticas do GitHub:
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pabloperezdev&show_icons=true&theme=radical)
-
-<!--
-**pabloperezdev/pabloperezdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contato
+- GitHub: [@pabloperezdev](https://github.com/pabloperezdev)
+- E-mail: pabloperez1987@gmail.com
