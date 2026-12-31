@@ -14,8 +14,8 @@ Trabalho com automação de processos críticos (BPA/Fortra Automate, migração
 Python · FastAPI · PostgreSQL · Redis · Docker · React/TypeScript · PowerShell · SQL Server · GitHub Actions
 
 ## Projetos
+- [Process Automation AI Agent](https://github.com/pabloperezdev/process-automation-ai-agent) — agente de triagem com RAG e citações, aprovação humana (`can_approve`), servidor MCP próprio, auditoria e evals
 - [PowerShell](https://github.com/pabloperezdev/PowerShell) — utilitário de comparação de diretórios por hash
-- Showcase de agente de automação com RAG, MCP, aprovação humana e evals — em publicação
 
 ## Formação
 Pós-graduação em Gestão de Serviços em TI (GSTSTI). Estudando desenvolvimento de agentes de IA, segurança de pagamentos (PCI DSS) e arquitetura de automação.
